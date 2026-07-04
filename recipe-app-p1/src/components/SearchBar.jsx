@@ -1,14 +1,19 @@
-function SearchBar(){
-    return (
-    
-     <div className="w-1/2 hidden md:block">
-          <input
-            type="text"
-            placeholder="Search recipes..."
-            className="w-full rounded-full border border-gray-300 px-5 py-3 outline-none transition focus:border-orange-500 focus:ring-2 focus:ring-orange-500"
-          />
-        </div>
-    );
+import { Search } from "lucide-react";
+
+function SearchBar() {
+  return (
+    <div className="relative w-full max-w-sm">
+      <Search
+        size={20}
+        className="absolute left-0 top-1/2 -translate-y-1/2 text-gray-500"
+      />
+      <input id="search"
+        type="text"
+        placeholder="Search recipes..."
+        className="w-full rounded-full border border-gray-300 bg-gray-50 py-2.5 pl-10 pr-4 outline-none focus:border-orange-500 focus:ring-2 focus:ring-orange-500"
+      />
+    </div>
+  );
 }
 
 export default SearchBar;
